@@ -1,0 +1,733 @@
+/* ============================ Variáveis de Tema ============================== */
+/* Facilita a troca de cores em um só lugar */
+:root{
+    --bg: #f7fafc; /*fundo geral*/
+    --fg: #0f172a; /*Cor do texto Principal*/
+    --muted: #475569; /*Cor Do Texto Secundário*/
+    --brand: #0ea5e9; /*Azul da marca de acento*/
+    --brand-dark: #0284c7;
+    --card: #ffffff; /*Cor de fundo dos cartões*/
+    --border: #e2e8f0; /*Cor de Borda Sutil*/
+}
+
+/* ================================ Reset Suave ================================= */
+/*Retira Padrões de margem*/
+box-sizing:border-box
+html, body{margin: 0; padding: 0;}
+
+/* ============================== Base da Página ================================ */
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, Arial, sans-serif;
+    color:var(--fg);
+    background: radial-gradient(1200px 800px at 20% - 10%, #e0f2fe 0%, transparent 60%), radial-gradient(1200px 800px at 120% 110%, #e0f2fe 0%, transparent 60%),
+    var(--bg); /*leve textura de fundo*/
+    line-height: 1.6;
+    background: linear-gradient(to right, #00341B, #009A50);
+}
+
+/* Container central para limitar a largura e centralizar conteúdo*/
+main, footer{
+    max-width: 1100px; /*Largura Máxima*/
+    margin: 0 auto; /*Centralizado*/
+    padding: 16px; /*Espaçamento Interno*/
+}
+
+/* ================================= Botões ================================== */
+
+.btn{
+    padding: 10px 20px;
+    background-color: #FFFFFF;
+    color: #000000;
+    border: none;
+    /* border: 5px solid transparent; */
+    border-image: linear-gradient(to right, #00341B 0%, #009A50 100%) 1;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover{
+    background-color: #00341B;
+    color: #FFFFFF;
+    transform: scale(1.05);
+}
+
+.btn:active{
+    transform: scale(0.98);
+}
+
+.entreContato {
+    padding-left: 0px;
+    padding-right: 0px;
+    /* Ordem: topo direita inferior esquerda */
+    margin: 10px 0px 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.entreContato {
+    padding-left: 0px;
+    padding-right: 0px;
+    /* Ordem: topo direita inferior esquerda */
+    margin: 10px 0px 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================================= Header ================================== */
+
+.menu-horizontal{ /* Menu superior */
+    padding: 0px 10px 0px 10px;
+    margin: 0;
+    list-style: none;
+    display: flex; /* Alinha os itens em uma linha */
+    align-items: center; /* Centralizando elementos */
+    justify-content: space-evenly; /* Centralizando elementos */
+    background-color: #ffffff;
+}
+
+.menu-horizontal li a { /* Configurações dos links dentro da lista */
+    display: block; /* Garante que o padding seja aplicado corretamente */
+    padding: 0px 30px; /* Adiciona espaçamento interno */
+    text-decoration: none; /* Remove sublinhado */
+    color: black; /* Define a cor do texto */
+}
+
+.nav-horizontal{  /* Barra de navegação entre os campos de futebol */
+    padding: 0px 10px 0px 10px;
+    margin: 0;
+    list-style: none;
+    display: flex; /* Alinha os itens em uma linha */
+    align-items: center; /* Centralizando elementos */
+    justify-content: space-evenly;
+    background-color: #007A3F;
+}
+
+.nav-horizontal li a { /* Configurações dos links dentro da lista */
+    display: block; /* Garante que o padding seja aplicado corretamente */
+    padding: 10px 20px; /* Adiciona espaçamento interno */
+    text-decoration: none; /* Remove sublinhado */
+    color: #ffffff; /* Define a cor do texto */
+    font-size: 12px;
+}
+
+/* ================================ Conteudo ================================= */
+
+.container {
+    display: flex; /* Alinhamento das divisorias internas */
+    flex-direction: row; /* garante horizontalidade */
+    justify-content: space-between;
+    gap: 20px; /* Adiciona um espaço (gap) entre as divs filhas */
+    width: 100%; /* Ocupa a largura total disponível */
+    background-color: #ffffff;
+}
+
+.section-esquerda { /* Texto descritivo do campo esportivo */
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.interno { /* Texto descritivo do campo esportivo */
+    text-align: justify;
+    /* padding: 0; */
+    padding: 0;
+    align-items: center;
+}
+
+.interno h2, h4 { /* configurações dos titulo (h2 e h4) */
+    margin: 0;
+    padding-left: 20px;
+    column-gap: 10px;
+}
+
+.zeromargens p { /* configurações dos paragrafos */
+    margin: 0;
+}
+
+.interno p {} /* NÃO APAGAR */
+
+.section-direita { /* região do mapa */
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgCampo{ 
+    width: 560px;
+    height: 480px;
+    overflow: hidden;
+}
+
+.imgCampo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* object-position: bottom;  deveria funcionar, depois eu vejo */
+}
+
+.section-direita .imagem-mapa {
+    margin: 0;
+    max-width: 100%;
+    height: auto; 
+    display: block; 
+    object-fit: contain; 
+}
+
+/* .imagem-mapa{
+
+} */
+
+.logoTopo{
+    width: 150px;
+    height: auto;
+    /*-- border-radius: 12px; */
+    padding-left: 8px;
+    padding-top: 20px;
+}
+
+
+/* ================================ Menu Horizontal dos Campos ================================= */
+
+.menu-scroll {
+    margin-left: 20px;
+    margin-right: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Habilita rolagem horizontal */
+    padding: 20px;
+    scroll-behavior: smooth; /* rolagem suave */
+    white-space: nowrap;
+}
+
+.menu-item {
+    background: #ffffff;
+    padding: 10px;
+    width: 300px; /* tamanho mínimo */
+    height: auto;
+    text-decoration: none;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.2s;
+}
+
+.menu-item:hover {
+    transform: scale(1.025);
+}
+
+.menu-item p {
+    /* padding-right: 5px; */
+    width: 250px;
+    text-align: left;
+    text-wrap: wrap;
+}
+
+.menu-item h2 {
+    text-wrap: wrap;
+    text-align: center;
+}
+
+.menu-item a {
+    color: black;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 450px;   /* altura padrão para todas */
+    object-fit: cover;   /* preenche o quadro sem distorcer */
+
+}
+
+/* ================================ contato ================================= */
+
+.containerContato {
+    display: flex;
+    flex-direction: row; 
+    gap: 20px; 
+    width: 70%;
+    height: 450px;
+    background-color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto; /* centraliza tudo */
+}
+
+.esquerdaTexto {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.esquerdaTexto h1 {
+    font-size: 40px;
+    margin: 0px 10px 5px 25px;
+}
+
+.esquerdaTexto h3 {
+    margin: 5px 10px 5px 25px;
+    color: #535353;
+}
+
+.esquerdaTexto h4 {
+    margin: 5px 10px 5px 25px;
+    color: #535353;
+}
+
+.esquerdaTexto p {
+    color: #535353;
+}
+
+.internoContato {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin: 10px 0px 0px 0px ;
+}
+.internoContatoEsquerda {
+    width: 5px; /* Largura da linha */
+    height: 100px; /* Altura da linha */
+    background-color: #007A3F; /* Cor da linha */
+    margin: 0px 0px 0px 50px ;
+}
+.internoContatoDireia {
+    flex: 1;
+}
+
+.direitaContato {
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 50px 10px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconsContato {
+    margin: 10px 0px 0px 40px;
+    display: flex;
+    gap: 15px;
+    justify-content: left; /* Centraliza as imagens horizontalmente */
+    flex-wrap: wrap;
+}
+
+.iconsContato img {
+    height: 25px;
+    width: auto;
+}
+
+.inputContato{
+    width: 100%;
+    height: 25px;
+}
+
+.inputArea { 
+    width: 100%;
+    height: 80px;
+    min-height: 10px;
+    resize: vertical;
+}
+
+.contatoTermos {
+    display: flex;
+    align-items: center; /* alinha verticalmente */
+    gap: 10px; /* espaço entre o checkbox e o texto */
+}
+
+.btnContato {
+    color: #FFFFFF;
+    background: radial-gradient(1200px 800px at 20% - 10%, #e0f2fe 0%, transparent 60%), radial-gradient(1200px 800px at 120% 110%, #e0f2fe 0%, transparent 60%),
+    var(--bg); /*leve textura de fundo*/
+    line-height: 1.6;
+    background: linear-gradient(to right, #009A50, #00341B);
+    width: 100%;
+}
+
+.btnContato:hover {
+    background-color: #00341B;
+    color: #FFFFFF;
+    transform: scale(0.95);
+}
+
+/* ================================ Calendario ================================= */
+/* Usado um modelo */
+
+.containerCalend {
+    display: flex; 
+    flex-direction: row; 
+    gap: 20px; 
+    width: 100%;
+    padding: 20px 0px 20px 0px ;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto; /* centraliza tudo */
+}
+
+/* Calendar container */
+.calendar {
+    width: 800px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    border-radius: 10px 10px 10px 10px ;
+}
+
+/* Calendar header styling */
+.calendar-header {
+    display: flex;
+    justify-content: space-between; /* <-- muda isso */
+    align-items: center; /* opcional: centraliza verticalmente */
+    flex-direction: row;
+    text-align: left;
+    color: #000000;
+    padding: 10px;
+    font-size: 1.2em; /* alguma o tamnho da fonte em 20% */
+    font-weight: bold;
+    padding: 0px 50px 0px 50px;
+}
+
+.calendar-header h4 {
+    font-size: 1.5em;
+    border-radius: 20px 20px 0px 0px;
+}
+
+.diaBase {
+    border-radius: 0px 0px 20px 20px;
+}
+
+/* Days of the week styling */
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    color: #000000;
+}
+
+.calendar-days div {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Date cells styling */
+.calendar-dates {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-dates div {
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ffffff;
+}
+
+/* Highlight today */
+.today {
+    background-color: #016e15;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* ================================ footer ================================= */
+
+.rodape {
+    padding-top: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.aba-datas {
+    padding-left: 0px;
+    padding-right: 0px;
+    /* Ordem: topo direita inferior esquerda */
+    margin: 10px 0px 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    gap: 200px;
+}
+
+/* footer */
+
+.rodape {
+    padding-top: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #ffffff;
+}
+
+
+
+/* footer */
+
+/*PÁGINA LOCALIZAÇÃO    */
+
+.mapa-embed {
+    width: 100%; /* Ocupa toda a section-esquerda */
+    min-height: 450px; /* Altura mínima para o mapa */
+    border: 0;
+    border-radius: 8px; /* Borda suave */
+    padding: 10px; /* Um pequeno respiro */
+}
+
+/* Bloco de informações na section-direita */
+.info-local {
+    width: 100%;
+    max-width: 400px; /* Limita a largura do bloco de texto */
+    text-align: left; /* Alinha o texto à esquerda (mesmo que o bloco esteja centrado) */
+    padding: 0 20px; /* Espaçamento interno */
+}
+
+.info-local h2 {
+    margin-top: 0; /* Remove margem superior do título */
+    font-size: 2.5em; /* Título maior */
+}
+
+.info-local h3 {
+    font-size: 1.5em;
+    color: var(--muted);
+    margin-top: -10px;
+}
+
+.info-local p {
+    font-size: 1.1em;
+    line-height: 1.5;
+}
+
+/* Container dos botões de app */
+.app-links {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column; /* Botões um abaixo do outro */
+    gap: 12px; /* Espaço entre os botões */
+    width: 100%;
+}
+
+/* Estilo base dos botões de app */
+.btn-app {
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    transition: transform 0.2s ease, opacity 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-app:hover {
+    transform: scale(1.03); /* Leve zoom ao passar o mouse */
+    opacity: 0.9;
+}
+
+/* Cores específicas de cada marca */
+.btn-app.uber {
+    background-color: #000000;
+}
+
+.btn-app.gmaps {
+    background-color: #4285F4; /* Azul Google */
+}
+
+.btn-app.waze {
+    background-color: #33CCFF; /* Azul Waze */
+}
+
+/* ================================ tela inicial ================================= */
+
+
+
+
+
+./* Reset e base */
+body.inicialTelaBody{ /* por motivos misteriosos isso funciona */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body.inicialTelaBody {
+
+    
+  font-family: Arial, sans-serif;
+  background: url("raiz/fotosCampos/campo inicial tela.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+}
+
+/* Header */
+.inicialTelaHeader {
+  background-color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+}
+
+.inicialTelaHeader h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+}
+
+.inicialUl {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.inicialUl li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.inicialUl li a:hover {
+  color: #00b050;
+}
+
+/* Seção principal */
+.meio {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.meio::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.meio-div {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.meio h2 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #00b050;
+}
+
+.meio h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 20px 0;
+  line-height: 1.4;
+}
+
+
+
+.btnInicial {
+  background-color: #ffffff;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 transparent;
+}
+
+
+.btnInicial:hover {
+  background-color: #ffffff;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ffffff;
+}
+
+/* Efeito de clique */
+.btnInicial:active {
+  transform: scale(0.95);
+  box-shadow: 0 0 10px #00b050;
+}
+
+
+
+
+/* Footer */
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 14px;
+}
+
+.rodape2 {
+    
+   max-width: 1501px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #000;
+}
+
+footer.rodape2 {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;      /* Altura ajustável com padding, não com height */
+  font-size: 14px;
+  font-style: italic;
+  width: 100%;             /* Garante que ocupe toda a largura */
+  position: relative;      /* Evita sobrepor outros elementos */
+  bottom: 0;
+  left: 0;
+}
+
+footer.rodape2 strong {
+  color: #00b050;          /* Cor destaque (verde) no nome da equipe */
+}
+
+
+
+.meio2 h2 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.meio2 {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.meio2::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
